@@ -1,0 +1,1 @@
+export default function CourseDisplay(){return <div>CourseDisplay Placeholder</div>;};

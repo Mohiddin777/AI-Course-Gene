@@ -1,0 +1,1 @@
+export default function Header(){return <header className='bg-purple-600 text-white p-4 text-center font-bold text-3xl'>AI Course Generator</header>;};
